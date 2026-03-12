@@ -1,0 +1,11 @@
+brand,model,year,condition,price,car_type,fuel_type,transmission,seats,mileage,features,description
+Toyota,Corolla,2021,used,18000,normal,petrol,automatic,5,32000,"apple carplay|backup camera|lane assist","Reliable sedan with strong fuel economy and low maintenance cost"
+Honda,Civic,2020,used,19000,normal,petrol,automatic,5,35000,"sunroof|backup camera|bluetooth","Comfortable and practical car for city and highway use"
+Mazda,Mazda3,2021,used,20000,normal,petrol,automatic,5,28000,"apple carplay|blind spot monitor","Fun to drive compact car with premium feel"
+Hyundai,Elantra,2022,used,17500,normal,petrol,automatic,5,26000,"android auto|apple carplay|backup camera","Value-for-money sedan with modern tech features"
+Tesla,Model 3,2021,used,29000,sport,ev,automatic,5,30000,"autopilot|navigation|heated seats","Electric sedan with performance and advanced tech"
+Ford,Mustang,2020,used,31000,sport,petrol,automatic,4,25000,"sport mode|premium audio|backup camera","Popular sports car with strong performance"
+BMW,3 Series,2021,used,32000,sport,petrol,automatic,5,22000,"sunroof|leather seats|apple carplay","Luxury sporty sedan with refined performance"
+Toyota,Camry,2023,new,28000,normal,petrol,automatic,5,0,"apple carplay|lane assist|adaptive cruise","Spacious sedan known for reliability and comfort"
+Honda,Accord,2023,new,30000,normal,petrol,automatic,5,0,"android auto|apple carplay|blind spot monitor","Well-rounded midsize sedan with modern safety"
+Kia,Sportage,2022,used,24000,normal,petrol,automatic,5,20000,"awd|apple carplay|backup camera","Compact SUV with practical cabin and safety features"

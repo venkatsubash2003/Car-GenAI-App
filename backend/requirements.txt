@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+pydantic-settings
+pandas
+numpy
+langchain
+langchain-core
+langchain-community
+langchain-huggingface
+huggingface_hub
+httpx
+tenacity
+python-multipart
